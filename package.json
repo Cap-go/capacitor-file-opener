@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-file-opener",
-  "version": "9.0.1",
+  "version": "9.0.2",
   "description": "Capacitor plugin for opening local files (PDF, DOCX, images, videos, APKs) with the default native viewer on iOS and Android.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",

@@ -4,7 +4,7 @@ import UIKit
 
 @objc(FileOpenerPlugin)
 public class FileOpenerPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
 
     public let identifier = "FileOpenerPlugin"
     public let jsName = "FileOpener"
