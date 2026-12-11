@@ -147,6 +147,24 @@ The `example-app/` folder is linked via `file:..` and can be used to validate na
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-pdf-viewer`](https://github.com/Cap-go/capacitor-pdf-viewer) ([docs](https://capgo.app/docs/plugins/pdf-viewer/)) — Focused alternative if you only need Opening and viewing PDF documents on iOS and Android. Dedicated in-app PDF viewer with programmatic page navigation (`goToPage`), zoom (`setZoom`), and direct URL/base64/file loading without leaving your app.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-pdf-generator`](https://github.com/Cap-go/capacitor-pdf-generator) ([docs](https://capgo.app/docs/plugins/pdf-generator/)) — Generating PDF files natively from HTML strings or remote URLs. Pairs directly with `capacitor-pdf-viewer`, `capacitor-file-opener`, `capacitor-file-sharer`, and `capacitor-printer`.
+- [`@capgo/capacitor-file-sharer`](https://github.com/Cap-go/capacitor-file-sharer) ([docs](https://capgo.app/docs/plugins/file-sharer/)) — Sharing and saving files via the OS share sheet on iOS, Android, and Web. Use when users need to export/send a file rather than just preview it; pair with `capacitor-share-target` to receive files shared into your app.
+- [`@capgo/capacitor-share-target`](https://github.com/Cap-go/capacitor-share-target) ([docs](https://capgo.app/docs/plugins/share-target/)) — Receiving files, images, and text shared into your Capacitor app from other apps. Incoming counterpart to `capacitor-file-sharer`.
+- [`@capgo/capacitor-printer`](https://github.com/Cap-go/capacitor-printer) ([docs](https://capgo.app/docs/plugins/printer/)) — Native AirPrint / Android PrintManager printing for PDFs, HTML, images, base64, and WebViews. Print counterpart to `capacitor-pdf-generator` and `capacitor-pdf-viewer`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`open(...)`](#open)
