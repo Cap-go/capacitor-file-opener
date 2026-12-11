@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-file-opener</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-file-opener</h1>
+      <p class="lead">Open local files (or URLs on web) with the default native viewer or app chooser.</p>
+
+      <label for="file-path">File path or URL</label>
+      <input id="file-path" type="text" value="https://capgo.app" placeholder="file:///path/to/document.pdf" />
+
+      <label for="content-type">MIME type (optional)</label>
+      <input id="content-type" type="text" placeholder="application/pdf" />
+
+      <div class="actions">
+        <button id="open-default">Open with default app</button>
+        <button id="open-chooser">Open with chooser</button>
+        <button id="get-version">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
