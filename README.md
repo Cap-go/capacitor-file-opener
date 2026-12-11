@@ -145,8 +145,6 @@ All `FileOpener.open({ filePath, contentType, openWithDefault, chooserPosition }
 
 The `example-app/` folder is linked via `file:..` and can be used to validate native and web behavior during development.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -164,6 +162,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-printer`](https://github.com/Cap-go/capacitor-printer) ([docs](https://capgo.app/docs/plugins/printer/)) — Native AirPrint / Android PrintManager printing for PDFs, HTML, images, base64, and WebViews. Print counterpart to `capacitor-pdf-generator` and `capacitor-pdf-viewer`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
